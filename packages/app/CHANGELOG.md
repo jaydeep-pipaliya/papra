@@ -1,5 +1,16 @@
 # @papra/app
 
+## 26.3.1
+
+### Patch Changes
+
+- [#981](https://github.com/papra-hq/papra/pull/981) [`f336b84`](https://github.com/papra-hq/papra/commit/f336b842c645744eb95ed0cf297739c2abc98800) Thanks [@CorentinTh](https://github.com/CorentinTh)! - Moved the theme picker to the user settings dropdown
+
+- [#984](https://github.com/papra-hq/papra/pull/984) [`8fe222b`](https://github.com/papra-hq/papra/commit/8fe222bb8f99a9f1fd0b3cb6c970b9e80e79f8e9) Thanks [@CorentinTh](https://github.com/CorentinTh)! - Switched the app configuration validation library to `valibot`. Config validation is now a bit stricter, with slightly different error messages.
+  - Boolean env variables previously considered non-truthy values as `false`. Now they will throw a validation error if the value is not a valid boolean-ish value
+  - `AUTH_PROVIDERS_CUSTOMS` json parsing now accepts only valid boolean values for the `pkce` property, while before it accepted any non-true value as `false`
+  - Stricter `AUTH_FORBIDDEN_EMAIL_DOMAINS` domain validation
+
 ## 26.3.0
 
 ### Minor Changes
